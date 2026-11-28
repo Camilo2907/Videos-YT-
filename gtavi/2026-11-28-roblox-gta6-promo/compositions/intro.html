@@ -1,0 +1,14 @@
+<template>
+  <style>
+    #root { position:absolute; inset:0; overflow:hidden; background:#000; }
+    #intro-video { position:absolute; inset:0; width:1080px; height:1920px; object-fit:cover; }
+  </style>
+  <!-- el meme "Roblox en serio te pasaste" ya renderizado (proyecto 2026-11-28-roblox-gta6) -->
+  <div id="root" data-composition-id="intro" data-width="1080" data-height="1920">
+    <video id="intro-video" class="clip" src="assets/footage/meme.mp4" data-start="0" data-duration="16.6" muted playsinline></video>
+  </div>
+  <script>
+    window.__timelines = window.__timelines || {};
+    window.__timelines["intro"] = gsap.timeline({ paused: true });
+  </script>
+</template>
