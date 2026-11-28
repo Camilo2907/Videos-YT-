@@ -5,6 +5,9 @@ OUT = sys.argv[1]
 # Opcional: JSON con el video de Camilo que va antes de la plantilla
 INTRO = json.load(open(sys.argv[2])) if len(sys.argv) > 2 else None
 OFF = INTRO["duration"] if INTRO else 0.0
+# Idioma de la plantilla: "en" (por defecto, el aprobado) o "es". Se elige con "idioma" en el JSON del intro.
+ES = bool(INTRO) and INTRO.get("idioma", "en") == "es"
+def tr(en, es): return es if ES else en
 
 ICON = {
     "thumb": "M1 21h4V9H1v12zm22-11c0-1.1-.9-2-2-2h-6.31l.95-4.57.03-.32c0-.41-.17-.79-.44-1.06L14.17 1 7.59 7.59C7.22 7.95 7 8.45 7 9v10c0 1.1.9 2 2 2h9c.83 0 1.54-.5 1.84-1.22l3.02-7.05c.09-.23.14-.47.14-.73v-2z",
@@ -57,7 +60,7 @@ def head(sid, n, words):
     lab = "".join(f'<span id="{sid}-w{i}" class="{"acc" if acc else ""}">{w}</span>'
                   for i, (w, acc) in enumerate(words))
     return f"""
-  <div id="{sid}-tag" class="step-tag" data-layout-allow-occlusion>STEP 0{n}</div>
+  <div id="{sid}-tag" class="step-tag" data-layout-allow-occlusion>{tr("STEP", "PASO")} 0{n}</div>
   <div id="{sid}-num" class="num-wrap" data-layout-allow-occlusion><div class="num-ring"></div><div class="num-in" data-layout-allow-occlusion><div class="num-echo e1" data-layout-allow-occlusion>{n}</div><div class="num-echo e2" data-layout-allow-occlusion>{n}</div><div class="num-glow" data-layout-allow-occlusion>{n}</div><div class="num-fill" data-layout-allow-occlusion>{n}</div><div class="num-shine" data-layout-allow-occlusion>{n}</div></div></div>
   <div id="{sid}-label" class="label">{lab}</div>"""
 
@@ -141,14 +144,14 @@ scenes = []
 
 # ---------- 1. LIKE ----------
 sid, dur = "s1", 2.0
-body = head(sid, 1, [("LIKE", False), ("THE VIDEO", True)]) + f"""
+body = head(sid, 1, tr([("LIKE", False), ("THE VIDEO", True)], [("DALE", False), ("LIKE", True)])) + f"""
   <div id="{sid}-card" class="glass" style="left:270px;top:1000px;width:540px;height:150px;border-radius:75px;">
     <div id="{sid}-up" style="position:absolute;left:62px;top:35px;width:80px;height:80px;">
       <svg id="{sid}-up-off" viewBox="0 0 24 24" width="80" height="80" style="position:absolute;inset:0;"><path d="{ICON['thumb']}" fill="none" stroke="#fff" stroke-width="1.6"/></svg>
       <svg id="{sid}-up-on" viewBox="0 0 24 24" width="80" height="80" style="position:absolute;inset:0;"><defs><linearGradient id="{sid}-g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff5d8f"/><stop offset="1" stop-color="#f3c56b"/></linearGradient></defs><path d="{ICON['thumb']}" fill="url(#{sid}-g)"/></svg>
     </div>
-    <div id="{sid}-txt-off" style="position:absolute;left:166px;top:42px;font:700 56px/66px 'Outfit';">Like</div>
-    <div id="{sid}-txt-on" style="position:absolute;left:166px;top:42px;font:700 56px/66px 'Outfit';color:#ffd0de;">Liked</div>
+    <div id="{sid}-txt-off" style="position:absolute;left:166px;top:42px;font:700 {tr(56, 44)}px/66px 'Outfit';">{tr("Like", "Me gusta")}</div>
+    <div id="{sid}-txt-on" style="position:absolute;left:166px;top:42px;font:700 {tr(56, 44)}px/66px 'Outfit';color:#ffd0de;">{tr("Liked", "Me gusta")}</div>
     <div style="position:absolute;left:356px;top:30px;width:3px;height:90px;background:rgba(255,255,255,.25);"></div>
     <svg viewBox="0 0 24 24" width="74" height="74" style="position:absolute;left:410px;top:38px;transform:rotate(180deg);"><path d="{ICON['thumb']}" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="1.6"/></svg>
   </div>
@@ -171,13 +174,13 @@ scenes.append((sid, dur, scene(sid, dur, body, js)))
 
 # ---------- 2. SUBSCRIBE ----------
 sid, dur = "s2", 2.2
-body = head(sid, 2, [("SUBSCRIBE", True)]) + f"""
+body = head(sid, 2, tr([("SUBSCRIBE", True)], [("SUSCRÍBETE", True)])) + f"""
   <div id="{sid}-btn" style="position:absolute;left:150px;top:1000px;width:620px;height:150px;border-radius:75px;
        background:linear-gradient(135deg,#ff2d55,#ff5d8f);box-shadow:0 26px 70px rgba(255,45,85,.5);overflow:hidden;">
     <div id="{sid}-btn-grey" style="position:absolute;inset:0;background:rgba(58,40,90,.96);opacity:0;"></div>
-    <div id="{sid}-t1" style="position:absolute;left:0;right:0;top:44px;text-align:center;font:400 54px/62px 'Archivo Black';letter-spacing:.04em;">SUBSCRIBE</div>
+    <div id="{sid}-t1" style="position:absolute;left:0;right:0;top:44px;text-align:center;font:400 54px/62px 'Archivo Black';letter-spacing:.04em;">{tr("SUBSCRIBE", "SUSCRIBIRSE")}</div>
     <div id="{sid}-t2" style="position:absolute;left:0;right:0;top:44px;text-align:center;font:400 50px/62px 'Archivo Black';letter-spacing:.04em;opacity:0;">
-      SUBSCRIBED <svg viewBox="0 0 24 24" width="50" height="50" style="vertical-align:-6px"><path d="{ICON['check']}" fill="#7fe3ff"/></svg></div>
+      {tr("SUBSCRIBED", "SUSCRITO")} <svg viewBox="0 0 24 24" width="50" height="50" style="vertical-align:-6px"><path d="{ICON['check']}" fill="#7fe3ff"/></svg></div>
   </div>
   <div id="{sid}-bell" class="glass" style="left:790px;top:1000px;width:150px;height:150px;border-radius:50%;">
     <div id="{sid}-bell-i" style="position:absolute;left:37px;top:35px;width:76px;height:76px;transform-origin:50% 10%;">
@@ -202,19 +205,19 @@ scenes.append((sid, dur, scene(sid, dur, body, js)))
 
 # ---------- 3. COMMENT ----------
 sid, dur = "s3", 3.0
-text = "This channel is fire"
+text = tr("This channel is fire", "Este canal es brutal")
 chars = "".join(f'<span id="{sid}-c{i}">{"&nbsp;" if ch==" " else ch}</span>' for i, ch in enumerate(text))
-body = head(sid, 3, [("DROP A", False), ("COMMENT", True)]) + f"""
+body = head(sid, 3, tr([("DROP A", False), ("COMMENT", True)], [("COMENTA", True)])) + f"""
   <div id="{sid}-card" class="glass" style="left:110px;top:950px;width:860px;height:360px;border-radius:40px;overflow:hidden;">
-    <div style="position:absolute;left:36px;top:26px;font:700 36px 'Outfit';">Comments</div>
+    <div style="position:absolute;left:36px;top:26px;font:700 36px 'Outfit';">{tr("Comments", "Comentarios")}</div>
     <div id="{sid}-post" style="position:absolute;left:36px;top:92px;right:36px;height:110px;">
       <div style="position:absolute;left:0;top:4px;width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#2fb3b0,#7fe3ff);"></div>
-      <div style="position:absolute;left:96px;top:0;font:500 28px 'Outfit';color:rgba(255,255,255,.65);">@you · just now</div>
+      <div style="position:absolute;left:96px;top:0;font:500 28px 'Outfit';color:rgba(255,255,255,.65);">{tr("@you · just now", "@tú · ahora")}</div>
       <div style="position:absolute;left:96px;top:38px;font:700 40px 'Outfit';">{text} <svg viewBox="0 0 24 24" width="38" height="38" style="vertical-align:-6px"><path d="{ICON['diamond']}" fill="#7fe3ff"/></svg></div>
     </div>
     <div style="position:absolute;left:30px;top:250px;width:72px;height:72px;border-radius:50%;background:linear-gradient(135deg,#2fb3b0,#7fe3ff);"></div>
     <div id="{sid}-field" style="position:absolute;left:122px;top:240px;width:580px;height:92px;border-radius:46px;background:rgba(255,255,255,.1);border:2px solid rgba(255,255,255,.18);">
-      <div id="{sid}-ph" style="position:absolute;left:32px;top:22px;font:500 38px 'Outfit';color:rgba(255,255,255,.62);">Add a comment...</div>
+      <div id="{sid}-ph" style="position:absolute;left:32px;top:22px;font:500 38px 'Outfit';color:rgba(255,255,255,.62);">{tr("Add a comment...", "Añade un comentario...")}</div>
       <div id="{sid}-typed" style="position:absolute;left:32px;top:22px;font:700 38px 'Outfit';white-space:nowrap;">{chars}<span id="{sid}-caret" style="display:inline-block;width:3px;height:40px;background:#ff5d8f;vertical-align:-6px;margin-left:4px;"></span></div>
     </div>
     <div id="{sid}-send" style="position:absolute;left:724px;top:240px;width:92px;height:92px;border-radius:50%;background:linear-gradient(135deg,#ff5d8f,#f3c56b);">
@@ -224,7 +227,7 @@ body = head(sid, 3, [("DROP A", False), ("COMMENT", True)]) + f"""
 t0, step = .55, .042
 typing = "\n    ".join(f'tl.set("#{sid}-c{i}",{{opacity:1}},{t0+i*step:.3f});' for i in range(len(text)))
 t_end = t0 + len(text) * step
-js = head_js(sid, 2) + f"""
+js = head_js(sid, tr(2, 1)) + f"""
     tl.fromTo("#{sid}-card",{{y:120,opacity:0,filter:"blur(12px)"}},{{y:0,opacity:1,filter:"blur(0px)",duration:.5,ease:"expo.out"}},.22);
     tl.set("#{sid}-typed span:not(#{sid}-caret)",{{opacity:0}},0);
     tl.set("#{sid}-post",{{opacity:0}},0);
@@ -241,7 +244,8 @@ scenes.append((sid, dur, scene(sid, dur, body, js)))
 
 # ---------- 4. SHARE ----------
 sid, dur = "s4", 2.2
-items = [("link", "Copy link"), ("msg", "Message"), ("send", "Send"), ("more", "More")]
+items = tr([("link", "Copy link"), ("msg", "Message"), ("send", "Send"), ("more", "More")],
+           [("link", "Copiar enlace"), ("msg", "Mensaje"), ("send", "Enviar"), ("more", "Más")])
 sheet = ""
 for i, (ic, lab) in enumerate(items):
     cx = 105 + i * 210
@@ -251,15 +255,15 @@ for i, (ic, lab) in enumerate(items):
         <svg viewBox="0 0 24 24" width="52" height="52" style="position:absolute;left:22px;top:22px;"><path d="{ICON[ic]}" fill="#fff"/></svg></div>
       <div id="{sid}-lb{i}" style="margin-top:10px;font:600 28px 'Outfit';white-space:nowrap;margin-left:-20px;margin-right:-20px;">{lab}</div>
     </div>"""
-body = head(sid, 4, [("SHARE", True), ("IT", False)]) + f"""
+body = head(sid, 4, tr([("SHARE", True), ("IT", False)], [("COMPÁRTELO", True)])) + f"""
   <div id="{sid}-btn" class="glass" style="left:330px;top:960px;width:420px;height:140px;border-radius:70px;">
     <svg viewBox="0 0 24 24" width="74" height="74" style="position:absolute;left:62px;top:33px;"><path d="{ICON['share']}" fill="#7fe3ff"/></svg>
-    <div style="position:absolute;left:160px;top:36px;font:700 56px/66px 'Outfit';">Share</div>
+    <div style="position:absolute;left:160px;top:36px;font:700 {tr(56, 48)}px/66px 'Outfit';">{tr("Share", "Compartir")}</div>
   </div>
   <div id="{sid}-sheet" class="glass" style="left:120px;top:1130px;width:840px;height:190px;border-radius:40px;">{sheet}
   </div>
   <div id="{sid}-tap" class="tap"></div>"""
-js = head_js(sid, 2) + f"""
+js = head_js(sid, tr(2, 1)) + f"""
     tl.fromTo("#{sid}-btn",{{scale:.6,opacity:0,filter:"blur(12px)"}},{{scale:1,opacity:1,filter:"blur(0px)",duration:.5,ease:"back.out(1.7)"}},.22);
     tl.set("#{sid}-sheet",{{opacity:0}},0);""" + tap_js(sid, 760, 1560, 540, 1030, .45, .75) + f"""
     tl.to("#{sid}-btn",{{scale:.93,duration:.08}},.75);
@@ -285,7 +289,7 @@ YT_CSS = """
   overflow:hidden; font-family:'Roboto',sans-serif; color:#f1f1f1; box-shadow:0 40px 120px rgba(0,0,0,.7);
   border:1px solid rgba(255,255,255,.08); }
 """
-body = head(sid, 5, [("VISIT THE", False), ("CHANNEL", True)]) + f"""
+body = head(sid, 5, tr([("VISIT THE", False), ("CHANNEL", True)], [("VISITA EL", False), ("CANAL", True)])) + f"""
   <div id="{sid}-card" class="yt">
     <svg viewBox="0 0 24 24" width="48" height="48" style="position:absolute;left:30px;top:26px;"><path d="M15.4 4.6L14 3.2 5.2 12l8.8 8.8 1.4-1.4L8 12z" fill="#f1f1f1"/></svg>
     <svg viewBox="0 0 24 24" width="46" height="46" style="position:absolute;left:800px;top:27px;"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#f1f1f1" stroke-width="2"/><path d="M15.5 15.5L21 21" stroke="#f1f1f1" stroke-width="2.2" stroke-linecap="round"/></svg>
@@ -297,9 +301,9 @@ body = head(sid, 5, [("VISIT THE", False), ("CHANNEL", True)]) + f"""
     <div id="{sid}-link" style="position:absolute;left:216px;top:494px;padding:6px 12px;border-radius:12px;font:500 28px 'Roboto';color:#f1f1f1;">
       <svg viewBox="0 0 24 24" width="30" height="30" style="vertical-align:-7px;margin-right:6px;"><path id="{sid}-link-i" d="{ICON['link']}" fill="#f1f1f1"/></svg><span id="{sid}-link-t">linktr.ee/xNeonVice</span></div>
     <div id="{sid}-btn" style="position:absolute;left:35px;top:572px;width:890px;height:76px;border-radius:38px;background:#f1f1f1;">
-      <div id="{sid}-b1" style="position:absolute;left:0;right:0;top:0;height:76px;display:flex;align-items:center;justify-content:center;font:500 32px 'Roboto';color:#0f0f0f;">Subscribe</div>
+      <div id="{sid}-b1" style="position:absolute;left:0;right:0;top:0;height:76px;display:flex;align-items:center;justify-content:center;font:500 32px 'Roboto';color:#0f0f0f;">{tr("Subscribe", "Suscribirse")}</div>
       <div id="{sid}-b2" style="position:absolute;left:0;right:0;top:0;height:76px;display:flex;align-items:center;justify-content:center;font:500 32px 'Roboto';color:#f1f1f1;opacity:0;">
-        <svg viewBox="0 0 24 24" width="34" height="34" style="vertical-align:-7px;margin-right:10px;"><path d="{ICON['bell']}" fill="#f1f1f1"/></svg>Subscribed
+        <svg viewBox="0 0 24 24" width="34" height="34" style="vertical-align:-7px;margin-right:10px;"><path d="{ICON['bell']}" fill="#f1f1f1"/></svg>{tr("Subscribed", "Suscrito")}
         <svg viewBox="0 0 24 24" width="30" height="30" style="vertical-align:-7px;margin-left:6px;"><path d="M7 10l5 5 5-5z" fill="#f1f1f1"/></svg></div>
     </div>
     <div id="{sid}-web" style="position:absolute;left:0;right:0;top:395px;bottom:0;background:#1f1f1f;border-radius:32px 32px 0 0;box-shadow:0 -20px 60px rgba(0,0,0,.6);">
@@ -412,7 +416,7 @@ index = f"""<!doctype html>
   </head>
   <body>
     <div id="root" data-composition-id="main" data-start="0" data-duration="{total}" data-width="1080" data-height="1920">
-      <div id="note" style="z-index:5">Giveaway rules at the link · Not affiliated with Rockstar Games</div>
+      <div id="note" style="z-index:5">{tr("Giveaway rules at the link · Not affiliated with Rockstar Games", "Reglas del sorteo en el link · Sin afiliación con Rockstar Games")}</div>
       <div id="bar">{seg}</div>
 {hosts}
 {audio}

@@ -210,6 +210,9 @@ Dura 14 s y la genera `generar.py`. Ya está aprobada por Camilo (v3):
   dorado, dos contornos (azul y rosa) y un brillo que los cruza.
 - Arriba siempre: "Giveaway rules at the link · Not affiliated with Rockstar Games" y la barra de 5 segmentos.
 - Títulos con sombra para que se lean sobre el fondo claro.
+- **Versión en español** (para videos con texto en español): agrega `"idioma": "es"` al `intro.json`. Cambia los textos a
+  PASO 0X · DALE LIKE · SUSCRÍBETE · COMENTA ("Este canal es brutal") · COMPÁRTELO · VISITA EL CANAL y la nota a
+  "Reglas del sorteo en el link · Sin afiliación con Rockstar Games". Sin `idioma`, sale en inglés igual que siempre.
 
 ## Reglas que no se rompen
 
