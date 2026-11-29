@@ -31,7 +31,7 @@ Por qué: «Casi dieciocho años, y una sola escena» es un dato exacto (Lucas 2
 | Tramo | Ahora | Propuesta |
 |---|---|---|
 | Cap. 1 | «…la dejaron casi sin querer» | «Pero los evangelios sí dejaron una pista. Una sola palabra, fácil de pasar por alto.» |
-| Cap. 2 | «…dijo haber encontrado algo que cambiaba todo» | «Y entonces, en el siglo diecinueve, un viajero ruso publicó una historia que dio la vuelta al mundo. Un manuscrito en el Himalaya… que nadie ha visto.» |
+| Cap. 2 | «…dijo haber encontrado algo que cambiaba todo» | «Y entonces, en el siglo diecinueve, un viajero ruso publicó una historia que dio la vuelta al mundo. Un manuscrito en el Himalaya… que nunca nadie ha mostrado.» |
 | Cap. 3 | «La India no es el único destino…» | «Pero la India no es el único destino que se propuso. Quedan tres teorías más: una inglesa, una egipcia y una del desierto.» |
 | Cap. 4 | «…en una pregunta de sus vecinos» | «Entonces, ¿dónde estuvo? Volvamos a la palabra del principio. Y a la pregunta de sus vecinos.» |
 | Giro | «…¿por qué nos cuesta tanto aceptarlo?» | «Y queda una pregunta: si eran años comunes, ¿por qué nos cuesta tanto imaginarlo?» *(«aceptarlo» podía sonar a corregir a un creyente)* |
