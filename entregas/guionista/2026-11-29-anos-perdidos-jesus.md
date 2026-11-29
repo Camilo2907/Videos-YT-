@@ -1,6 +1,7 @@
-# Los años perdidos de Jesús: ¿dónde estuvo entre los 12 y los 30?
-Duración objetivo: ~12 min (máximo 13) · Voz El Faraón ≈125 palabras por minuto · Palabras de narración: ≈1.435 (≈11:30; máximo 1.600)
-Estado: **BORRADOR** para afinar con el Gancho y aprobar con Camilo.
+# ¿Dónde estuvo Jesús durante 18 años?
+Duración objetivo: ~12 min (máximo 13) · Voz El Faraón ≈125 palabras por minuto · Palabras de narración: ≈1.450 (≈11:35; máximo 1.600)
+Estado: **GUION FINAL aprobado por Camilo** (2026-11-29): título elegido por Camilo, gancho A, mini ganchos y miniatura A del AGENTE · Gancho (`entregas/gancho/2026-11-29-anos-perdidos-jesus-ganchos.md`).
+Versión para voz: `entregas/guionista/2026-11-29-anos-perdidos-jesus-voz.md`. Los **[MINI GANCHO]** se narran: son la última frase de cada tramo.
 Referencia: «The 18 Missing Years of Jesus: Where Did He Go?» (Beyond the Bible). **No se vio ni hay transcripción.** Solo se tomó el tema. Guion, investigación y fuentes propios.
 
 Claves para todos los agentes:
@@ -16,13 +17,11 @@ Claves para todos los agentes:
 Los evangelios cuentan cómo nació Jesús.
 Cuentan su muerte con todo detalle.
 Pero entre los doce y los treinta años… silencio.
-Casi dieciocho años de los que no sabemos casi nada.
-Y ese vacío se llenó de teorías.
-Que viajó a la India y aprendió de monjes budistas.
-Que navegó hasta Inglaterra.
-Que vivió con una secta secreta junto al mar Muerto.
-¿Hay algo de verdad en todo esto?
-Hoy vamos a seguir cada pista.
+Casi dieciocho años, y una sola escena.
+Ese vacío se llenó de teorías.
+Se ha dicho que viajó a la India, que navegó hasta Inglaterra, que vivió con una comunidad aislada junto al mar Muerto.
+¿Hay algo de verdad en todo eso?
+Hoy seguimos cada pista, una por una.
 Y la respuesta más probable está escondida en una sola palabra.
 
 [VISUAL: línea de tiempo dorada de la vida de Jesús: «nacimiento» y «ministerio y muerte» iluminados, y en el medio un tramo vacío que parpadea con «12 → 30»; tres destinos que aparecen sobre un mapa antiguo (India, Inglaterra, mar Muerto) con signos de pregunta; una palabra borrosa en griego que no se alcanza a leer (será *tékton*).]
@@ -54,7 +53,7 @@ Se escribieron para anunciar el mensaje y la muerte de Jesús, no para contar su
 Y el evangelio de Juan lo admite: hay muchas otras cosas que hizo Jesús y que no están escritas.
 
 [VISUAL: mapa animado Nazaret → Jerusalén con el recorrido de la caravana; reconstrucción ilustrada del templo de Jerusalén; arte clásico de dominio público de «Jesús entre los doctores» (Wikimedia Commons); cita de Lucas 2:46 en tarjeta de pergamino; contador de edad 12 → 30 que avanza rápido; tarjeta «bar mitzvá = costumbre posterior».]
-[MINI GANCHO: «Pero los evangelios sí dejaron una pista. Y la dejaron casi sin querer».]
+[MINI GANCHO: «Pero los evangelios sí dejaron una pista. Una sola palabra, fácil de pasar por alto».]
 
 ## CAPÍTULO 2 · La pista del carpintero (2:45–4:50) · ≈265 palabras
 **[TEXTO]**
@@ -85,7 +84,7 @@ Y el arameo como lengua de todos los días.
 El mismo Lucas dice que, al llegar a Nazaret, Jesús entró en la sinagoga «conforme á su costumbre».
 
 [VISUAL: cita de Marcos 6:3 en tarjeta; la palabra griega «τέκτων · tékton» se ilumina en dorado y se despliega en íconos (madera, piedra, casa); mapa animado de Galilea con Nazaret y Séforis y una línea de «6 km»; fotos de libre licencia de las ruinas y mosaicos de Séforis (Tzipori); herramientas antiguas de carpintero; arte clásico de dominio público de Jesús en el taller de José.]
-[MINI GANCHO: «Pero en el siglo diecinueve, un viajero ruso dijo haber encontrado algo que cambiaba todo. Un manuscrito en el Himalaya».]
+[MINI GANCHO: «Y entonces, en el siglo diecinueve, un viajero ruso publicó una historia que dio la vuelta al mundo. Un manuscrito en el Himalaya… que nunca nadie ha mostrado».]
 
 ## CAPÍTULO 3 · El manuscrito del Himalaya (4:50–6:50) · ≈245 palabras
 **[TRADICIÓN]**
@@ -109,7 +108,7 @@ No hay una copia, ni una foto, ni un original que se pueda estudiar.
 Por eso la gran mayoría de los historiadores considera el relato de Notovitch un fraude.
 
 [VISUAL: portada facsimilar de *La vie inconnue de Jésus-Christ* (1894, dominio público); mapa animado de Ladakh con el monasterio de Hemis; foto de libre licencia del monasterio de Hemis; retrato de dominio público de Max Müller; línea de tiempo 1887 (viaje) → 1894 (libro) → 1895 (visita de Douglas); tarjeta final «Manuscrito de Issa: nunca mostrado».]
-[MINI GANCHO: «La India no es el único destino. Hay una leyenda que lleva a Jesús mucho más al oeste».]
+[MINI GANCHO: «Pero la India no es el único destino que se propuso. Quedan tres teorías más: una inglesa, una egipcia y una del desierto».]
 
 ## CAPÍTULO 4 · Inglaterra, Egipto y el mar Muerto (6:50–8:55) · ≈265 palabras
 **[TRADICIÓN]**
@@ -138,14 +137,15 @@ Jesús, en cambio, comía con pecadores y recaudadores de impuestos.
 Y en esos manuscritos Jesús no aparece ni una sola vez.
 
 [VISUAL: mapa animado del Mediterráneo con rutas hacia Britania, Egipto y el mar Muerto; foto de libre licencia de la abadía y el Tor de Glastonbury; retrato de dominio público de William Blake; arte clásico de la huida a Egipto (dominio público); tarjeta «Celso · s. II → respuesta de Orígenes · s. III»; foto de libre licencia de las cuevas de Qumrán y de un fragmento de los manuscritos; comparación lado a lado ESENIOS / JESÚS (pureza y apartarse frente a comer con pecadores).]
-[MINI GANCHO: «Entonces, ¿dónde estuvo? La respuesta más probable estuvo siempre en el texto. En una pregunta de sus vecinos».]
+[MINI GANCHO: «Entonces, ¿dónde estuvo? Volvamos a la palabra del principio. Y a la pregunta de sus vecinos».]
 
 ## GIRO · La respuesta de los vecinos (8:55–10:30) · ≈200 palabras
 **[ESTUDIOS]**
-Volvamos a esa escena de Marcos.
+Es la escena de Marcos.
 Jesús enseña en la sinagoga de su pueblo.
 Y la gente, en vez de maravillarse, se incomoda.
 «¿No es éste el carpintero, hijo de María, hermano de Jacobo, y de José, y de Judas, y de Simón?».
+Ahí está otra vez la palabra: tékton.
 Fíjate en lo que revela esa pregunta.
 Lo conocen.
 Conocen a su madre, a sus hermanos, su oficio.
@@ -161,14 +161,14 @@ Que el Hijo de Dios, según su fe, pasara casi veinte años como un trabajador m
 Para el historiador, es simplemente lo más probable.
 
 [VISUAL: regreso a la sinagoga de Nazaret en ilustración; la cita de Marcos 6:3 se ilumina palabra por palabra (carpintero, María, hermanos); la palabra «tékton» del gancho por fin se lee clara; portadas o tarjetas de los estudios (Meier, Sanders, Vermes, Ehrman) sin fotos de autores; taller de carpintero con luz cálida.]
-[MINI GANCHO: «Y queda una pregunta: si eran años comunes, ¿por qué nos cuesta tanto aceptarlo?».]
+[MINI GANCHO: «Y queda una pregunta: si eran años comunes, ¿por qué nos cuesta tanto imaginarlo?».]
 
 ## CIERRE (10:30–11:30) · ≈120 palabras
 Hagamos un resumen.
 Uno: los evangelios callan sobre la juventud de Jesús porque no buscaban contar su biografía, sino su mensaje.
 Dos: los viajes a la India, a Inglaterra o con los esenios son leyendas y teorías. Ninguna tiene pruebas sólidas, y el manuscrito de Issa nunca se mostró.
 Tres: la pista más firme está en sus propios vecinos. Lo conocían como el carpintero.
-Tal vez nos cuesta aceptarlo porque esperamos que lo extraordinario venga de lejos.
+Tal vez nos cuesta imaginarlo porque esperamos que lo extraordinario venga de lejos.
 Y a veces viene de un pueblo pequeño… y de un taller.
 En este canal seguimos recorriendo los textos, los personajes y los símbolos de las grandes religiones.
 Siempre con respeto, y siempre yendo a la fuente.
@@ -181,14 +181,14 @@ Nos vemos en el próximo video.
 ## Tiempos estimados (voz El Faraón ≈125 palabras por minuto)
 | Tramo | Palabras | Minutos |
 |---|---|---|
-| Gancho | 86 | 0:40 |
-| Cap. 1 · El niño en el templo | 256 | 2:05 |
-| Cap. 2 · La pista del carpintero | 266 | 2:05 |
-| Cap. 3 · El manuscrito del Himalaya | 245 | 2:00 |
-| Cap. 4 · Inglaterra, Egipto y el mar Muerto | 264 | 2:05 |
-| Giro · La respuesta de los vecinos | 198 | 1:35 |
+| Gancho | 81 | 0:40 |
+| Cap. 1 · El niño en el templo | 258 | 2:05 |
+| Cap. 2 · La pista del carpintero | 274 | 2:10 |
+| Cap. 3 · El manuscrito del Himalaya | 250 | 2:00 |
+| Cap. 4 · Inglaterra, Egipto y el mar Muerto | 262 | 2:05 |
+| Giro · La respuesta de los vecinos | 203 | 1:35 |
 | Cierre | 120 | 1:00 |
-| **Total** | **≈1.435** | **≈11:30** (margen de ≈165 palabras hasta el máximo de 1.600) |
+| **Total** | **≈1.450** | **≈11:35** (máximo 1.600 palabras) |
 
 ## Notas para Visuales y Editor
 - Jesús adulto o niño: solo arte clásico de dominio público. Nada de rostros realistas hechos con IA.
