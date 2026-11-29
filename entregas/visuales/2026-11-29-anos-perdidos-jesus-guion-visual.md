@@ -244,4 +244,4 @@ Las que tienen licencia CC BY o CC BY-SA piden mencionar al autor en la descripc
 | J26 | Cueva 4 de Qumrán (foto) | Bahnfrend | CC BY-SA 4.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Cave_4Q%2C_Caves_of_Qumran%2C_2019_%2801%29.jpg) | lista |
 | J27 | Gran Rollo de Isaías, Qumrán (franja: usar como tira) | Unknown artist Unknown artist | Dominio público | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Great_Isaiah_Scroll_MS_A_%281QIsa%29_-_Google_Art_Project.jpg) | lista |
 | J28 | Monasterio de Hemis, patio (foto) | Ingo Mehling | CC BY-SA 3.0 | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Hemis_Gompa_-_Prayer_Hall.jpg) | lista |
-| J30 | Portada de «The Unknown Life of Jesus Christ», Notovitch (edición inglesa de 1916; la francesa es de 1894) | Nicolas Notovitch (Internet Archive) | Dominio público | [Internet Archive](https://archive.org/details/unknownlifejesu01notogoog) | lista |
+| J30 | Portada de «La vie inconnue de Jésus-Christ», Notovitch, París, 1894 | Nicolas Notovitch (Internet Archive) | Dominio público | [Internet Archive](https://archive.org/details/lavieinconnuede00notogoog) | lista |
